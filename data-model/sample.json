@@ -1,0 +1,13 @@
+{
+  "pk": "$ms-engagement#segment_some-label",
+  "sk": "$segmem_1#user:01JT2FAJC1Q9JKP913RHJHXX4K",
+  "gsi1pk": "$ms-engagement#segmentmember_user:01JT2FAJC1Q9JKP913RHJHXX4K",
+  "gsi1sk": "$segmem_1#segment_some-label",
+  "segment": "some-label",
+  "segmentMember": "user:01JT2FAJC1Q9JKP913RHJHXX4K",
+  "createdAt": 1746580479503,
+  "createdBy": "system/x",
+    "expiresAt": 1746580479503,
+  "__edb_e__": "SEGMEM",
+  "__edb_v__": "1"
+}
